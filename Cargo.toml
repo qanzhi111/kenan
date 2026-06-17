@@ -1,0 +1,21 @@
+[package]
+name = "poc-contribution"
+version = "0.1.0"
+edition = "2021"
+description = "PoC (Proof of Contribution) mathematical engine for distributed AI network"
+license = "MIT"
+
+[dependencies]
+# 数学运算
+rust_decimal = "1.33"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# 密码学基础（演示用，实际生产需替换为arkworks）
+sha2 = "0.10"
+
+# 日志
+log = "0.4"
+env_logger = "0.11"
+
+
